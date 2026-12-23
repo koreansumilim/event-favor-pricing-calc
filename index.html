@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF7F4">
+  <title>Event Favor Pricing Calculator — Tiered Profit &amp; Breakeven (2026) | FavorTier</title>
+  <meta name="description" content="Free event favor pricing calculator for wedding and party favors. Enter material, packaging and labor cost per unit for 25 / 50 / 100 / 250+ tiers, model Etsy (6.5% + $0.20 + 3% + $0.25) or Stripe (2.9% + $0.30) fees, loss rate and editable sales tax, then see profit per unit, margin, breakeven price and a LOSS / CAUTION / HEALTHY signal for each tier.">
+  <meta name="keywords" content="event favor pricing calculator, wedding favor pricing calculator, event favor profit calculator, tiered pricing calculator, etsy fee calculator, etsy profit margin calculator, favor cost per unit, breakeven price calculator, wedding favor business, party favor pricing, etsy 6.5% transaction fee, etsy listing fee $0.20, stripe fee calculator 2.9% + $0.30, event favor business kit, bulk favor pricing, small batch pricing">
+  <meta name="author" content="KJI Studio">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/event-favor-pricing-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FavorTier — Event Favor Tiered Pricing Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Event Favor Pricing Calculator — Tiered Profit &amp; Breakeven (2026) | FavorTier">
+  <meta property="og:description" content="Price wedding and party favors by tier (25 / 50 / 100 / 250+): Etsy or Stripe fees, loss rate, editable sales tax, breakeven price and a LOSS / CAUTION / HEALTHY signal.">
+  <meta property="og:url" content="https://koreansumilim.github.io/event-favor-pricing-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/event-favor-pricing-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FavorTier — Event Favor Tiered Pricing Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Event Favor Pricing Calculator — FavorTier">
+  <meta name="twitter:description" content="Tiered favor pricing with Etsy &amp; Stripe fees, loss rate, sales tax and a LOSS / CAUTION / HEALTHY signal.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/event-favor-pricing-calc/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23B9A6E8'/%3E%3Crect x='19' y='22' width='26' height='26' rx='6' fill='%23FFFDF9'/%3E%3Crect x='16' y='16' width='32' height='8' rx='4' fill='%23F6B7C8'/%3E%3Ccircle cx='32' cy='36' r='5' fill='%23F5D584'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I price event favors for weddings and parties?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the real cost of one unit — materials, packaging and your labor — then add a loss allowance for breakage and overproduction. Add the selling fees (Etsy takes 6.5% + $0.20 + 3% + $0.25 per order; Stripe takes 2.9% + $0.30) and divide the fixed part by the number of units in the order. Price above your breakeven and check that the margin clears the target you set — the calculator shows LOSS, CAUTION or HEALTHY for each tier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Etsy take from an event favor order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Etsy charges a 6.5% transaction fee on the item price, a $0.20 listing fee that renews when the listing sells, and payment processing of 3% + $0.25 per order in the US. Together that is 9.5% of the item subtotal plus $0.45 per order. On a $10.50 favor in a 25-unit order, the fees come to about $1.02 per unit ($25.39 for the order). Offsite Ads, Etsy Ads and shipping labels are not included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do Stripe fees look like on the same order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stripe's standard US rate is 2.9% + $0.30 per successful card charge. On the same $262.50 order that is $7.61 + $0.30 = $7.91, or about $0.32 per unit — much less than Etsy's marketplace fee, because you are paying for your own website, invoicing and traffic. The calculator switches the whole worksheet between Etsy and Stripe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a healthy profit margin for event favors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most small-batch favor makers aim for 30–40% profit margin after materials, labor and selling fees, and the default target here is 30%. Below 20% there is little room to absorb a failed batch, a rush order or a discount request. Enter your own target margin and the calculator flags every tier that falls short as CAUTION and every tier that loses money as LOSS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why include a loss or spoilage rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Favors break, labels peel and you always make a few extra jars or boxes to cover defects. A 3% loss rate means every finished unit costs (material + packaging + labor) x 1.03. Set the rate per tier: small hand-poured batches usually waste more than bulk orders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the breakeven price calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Breakeven is the list price at which profit per unit is exactly zero. With sales tax added on top: breakeven = (cost per unit + fixed fee per unit) / (1 - percentage fee rate). For Etsy that is (cost + $0.45 / units) / 0.905; for Stripe it is (cost + $0.30 / units) / 0.971. If the list price is tax-inclusive, the formula divides by (1 / (1 + tax rate) - percentage fee rate) instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I add sales tax on Etsy or on my own Stripe checkout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on how you sell. Etsy is a marketplace facilitator and collects and remits sales tax on marketplace orders in states with such laws, so it is not your revenue. On your own Stripe checkout you may need to register and collect where you have nexus. This tool lets you edit the sales tax rate and choose whether it is added on top of the listed price (buyer pays) or already included in it (you remit it from the price). Ask a tax professional about your state."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does tiered pricing change profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two effects add up: bulk materials, packaging and labor lower the cost per unit at larger tiers, and each order spreads the fixed fee ($0.45 on Etsy, $0.30 on Stripe) over more units. Drop your per-unit price as the tier grows, but keep checking that the margin at 250+ units still clears your target — the comparison table shows all four tiers side by side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is not included in the estimate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Offsite Ads (15% on Etsy under $10,000 a year, 12% above), Etsy Ads, shipping and labels, payment disputes, subscription tools, income tax and tax on fees. Numbers are rounded to cents and use the rates checked on December 23, 2026. Add an extra cushion if you advertise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is FavorTier a tax or financial advisor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. FavorTier is a free planning calculator by KJI Studio and is not affiliated with Etsy or Stripe. Results are estimates for pricing decisions only, not tax, legal or accounting advice. Etsy and Stripe rates and sales tax rules can change — verify them in your seller dashboard and with a qualified professional before you set final client prices."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "FavorTier — Event Favor Tiered Pricing Calculator",
+    "url": "https://koreansumilim.github.io/event-favor-pricing-calc/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "en",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "KJI Studio" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#calc">Skip to the calculator</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="FavorTier home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="30" height="30" fill="none">
+            <rect x="11" y="13" width="18" height="19" rx="5" fill="#EFE9FB"/>
+            <rect x="9" y="9" width="22" height="6" rx="3" fill="#F6B7C8"/>
+            <circle cx="20" cy="23" r="4" fill="#F5D584"/>
+            <path d="M20 27v3" stroke="#B9A6E8" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>FavorTier</strong>
+          <small>Event favor pricing calculator · by KJI Studio</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#calc">Calculator</a>
+        <a href="#reference">Fee table</a>
+        <a href="#guide">Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Free calculator · Wedding &amp; party favors · US fees 2026</p>
+          <h1 id="hero-title">Price every favor tier<br><em>with your eyes open.</em></h1>
+          <p class="hero-sub">Materials, packaging, labor, breakage and Etsy or Stripe fees all change with order size. Enter your real numbers for 25, 50, 100 and 250+ units and see profit per unit, margin, breakeven price and a clear LOSS / CAUTION / HEALTHY signal for every tier.</p>
+          <div class="hero-chips" aria-label="Key features">
+            <span class="chip chip-lilac">4 quantity tiers</span>
+            <span class="chip chip-blush">Etsy &amp; Stripe fees</span>
+            <span class="chip chip-mint">Breakeven &amp; target price</span>
+            <span class="chip chip-butter">Sales tax editable</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Tier snapshot">
+          <p class="hero-card-kicker">Tier snapshot · margin at your list price</p>
+          <div class="snap-row" data-snap="0" data-status="caution"><span class="snap-units">25 units</span><span class="snap-bar"><i></i></span><span class="snap-margin">—</span><span class="snap-dot" aria-hidden="true"></span></div>
+          <div class="snap-row" data-snap="1" data-status="healthy"><span class="snap-units">50 units</span><span class="snap-bar"><i></i></span><span class="snap-margin">—</span><span class="snap-dot" aria-hidden="true"></span></div>
+          <div class="snap-row" data-snap="2" data-status="healthy"><span class="snap-units">100 units</span><span class="snap-bar"><i></i></span><span class="snap-margin">—</span><span class="snap-dot" aria-hidden="true"></span></div>
+          <div class="snap-row" data-snap="3" data-status="healthy"><span class="snap-units">250+ units</span><span class="snap-bar"><i></i></span><span class="snap-margin">—</span><span class="snap-dot" aria-hidden="true"></span></div>
+          <p class="hero-card-note">Sample worksheet · Etsy fees · target margin 30%</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== CALCULATOR ============================== -->
+    <section id="calc" class="calc-section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The worksheet</p>
+          <h2 id="calc-title">Tiered event favor pricing calculator</h2>
+        </div>
+
+        <div class="calc-grid">
+          <div class="card form-card">
+            <div class="global-settings" aria-label="Order settings">
+              <div class="field">
+                <span class="label-like" id="channel-label">Where do you sell?</span>
+                <div class="segmented" role="radiogroup" aria-labelledby="channel-label">
+                  <label class="seg-opt"><input type="radio" name="channel" id="ch-etsy" value="etsy" checked><span>Etsy marketplace<br><small>6.5% + $0.20 + 3% + $0.25</small></span></label>
+                  <label class="seg-opt"><input type="radio" name="channel" id="ch-stripe" value="stripe"><span>Stripe invoice / own site<br><small>2.9% + $0.30</small></span></label>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="target-margin">Target profit margin <span class="unit">%</span></label>
+                  <input type="number" id="target-margin" name="target-margin" min="0" max="99" step="0.5" inputmode="decimal" value="30" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="tax-rate">Sales tax rate <span class="unit">% · editable</span></label>
+                  <input type="number" id="tax-rate" name="tax-rate" min="0" max="100" step="0.01" inputmode="decimal" value="7" autocomplete="off">
+                </div>
+              </div>
+              <label class="check-line" for="tax-included">
+                <input type="checkbox" id="tax-included" name="tax-included">
+                <span><strong>Sales tax is already included in my listed price</strong><small>Off: tax is added on top at checkout (buyer pays). On: you carve the tax out of the price you charge and remit it.</small></span>
+              </label>
+            </div>
+
+            <div class="tier-tabs" role="tablist" aria-label="Quantity tier">
+              <button type="button" class="tier-tab is-on" data-tier="0" role="tab" aria-selected="true" aria-controls="tier-panel-0" id="tier-tab-0">Tier 1<small>25 units</small></button>
+              <button type="button" class="tier-tab" data-tier="1" role="tab" aria-selected="false" aria-controls="tier-panel-1" id="tier-tab-1" tabindex="-1">Tier 2<small>50 units</small></button>
+              <button type="button" class="tier-tab" data-tier="2" role="tab" aria-selected="false" aria-controls="tier-panel-2" id="tier-tab-2" tabindex="-1">Tier 3<small>100 units</small></button>
+              <button type="button" class="tier-tab" data-tier="3" role="tab" aria-selected="false" aria-controls="tier-panel-3" id="tier-tab-3" tabindex="-1">Tier 4<small>250+ units</small></button>
+            </div>
+
+            <form id="favor-form" novalidate>
+              <!-- Tier 1 -->
+              <div class="tier-panel" data-panel="0" id="tier-panel-0" role="tabpanel" aria-labelledby="tier-tab-0">
+                <p class="panel-note">Tier 1 · one client order of <strong>25 units</strong> — small batch, retail-proof pricing.</p>
+                <div class="field-row">
+                  <div class="field"><label for="q-0">Units in this order</label><input type="number" id="q-0" name="q-0" min="1" step="1" inputmode="numeric" value="25" autocomplete="off"></div>
+                  <div class="field"><label for="price-0">List price per unit <span class="unit">USD</span></label><input type="number" id="price-0" name="price-0" min="0" step="0.01" inputmode="decimal" value="10.50" autocomplete="off"></div>
+                </div>
+                <div class="field-row three">
+                  <div class="field"><label for="mat-0">Material cost <span class="unit">/ unit</span></label><input type="number" id="mat-0" name="mat-0" min="0" step="0.01" inputmode="decimal" value="4.20" autocomplete="off"></div>
+                  <div class="field"><label for="pack-0">Packaging <span class="unit">/ unit</span></label><input type="number" id="pack-0" name="pack-0" min="0" step="0.01" inputmode="decimal" value="0.85" autocomplete="off"></div>
+                  <div class="field"><label for="labor-0">Labor <span class="unit">/ unit</span></label><input type="number" id="labor-0" name="labor-0" min="0" step="0.01" inputmode="decimal" value="1.20" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                  <div class="field"><label for="loss-0">Loss / spoilage rate <span class="unit">%</span></label><input type="number" id="loss-0" name="loss-0" min="0" max="100" step="0.5" inputmode="decimal" value="3" autocomplete="off"></div>
+                  <div class="field hint-field"><span class="field-hint">3% means you make 1.03 units of cost for every 1 unit sold — breakage, overpour, extra jars.</span></div>
+                </div>
+              </div>
+
+              <!-- Tier 2 -->
+              <div class="tier-panel" data-panel="1" id="tier-panel-1" role="tabpanel" aria-labelledby="tier-tab-1" hidden>
+                <p class="panel-note">Tier 2 · one client order of <strong>50 units</strong> — bulk supplies start to lower the unit cost.</p>
+                <div class="field-row">
+                  <div class="field"><label for="q-1">Units in this order</label><input type="number" id="q-1" name="q-1" min="1" step="1" inputmode="numeric" value="50" autocomplete="off"></div>
+                  <div class="field"><label for="price-1">List price per unit <span class="unit">USD</span></label><input type="number" id="price-1" name="price-1" min="0" step="0.01" inputmode="decimal" value="12.00" autocomplete="off"></div>
+                </div>
+                <div class="field-row three">
+                  <div class="field"><label for="mat-1">Material cost <span class="unit">/ unit</span></label><input type="number" id="mat-1" name="mat-1" min="0" step="0.01" inputmode="decimal" value="3.85" autocomplete="off"></div>
+                  <div class="field"><label for="pack-1">Packaging <span class="unit">/ unit</span></label><input type="number" id="pack-1" name="pack-1" min="0" step="0.01" inputmode="decimal" value="0.80" autocomplete="off"></div>
+                  <div class="field"><label for="labor-1">Labor <span class="unit">/ unit</span></label><input type="number" id="labor-1" name="labor-1" min="0" step="0.01" inputmode="decimal" value="1.05" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                  <div class="field"><label for="loss-1">Loss / spoilage rate <span class="unit">%</span></label><input type="number" id="loss-1" name="loss-1" min="0" max="100" step="0.5" inputmode="decimal" value="3" autocomplete="off"></div>
+                  <div class="field hint-field"><span class="field-hint">Add 0.5–1 point if this tier adds a new decoration or hand-lettered tag.</span></div>
+                </div>
+              </div>
+
+              <!-- Tier 3 -->
+              <div class="tier-panel" data-panel="2" id="tier-panel-2" role="tabpanel" aria-labelledby="tier-tab-2" hidden>
+                <p class="panel-note">Tier 3 · one client order of <strong>100 units</strong> — the sweet spot for most weddings.</p>
+                <div class="field-row">
+                  <div class="field"><label for="q-2">Units in this order</label><input type="number" id="q-2" name="q-2" min="1" step="1" inputmode="numeric" value="100" autocomplete="off"></div>
+                  <div class="field"><label for="price-2">List price per unit <span class="unit">USD</span></label><input type="number" id="price-2" name="price-2" min="0" step="0.01" inputmode="decimal" value="11.00" autocomplete="off"></div>
+                </div>
+                <div class="field-row three">
+                  <div class="field"><label for="mat-2">Material cost <span class="unit">/ unit</span></label><input type="number" id="mat-2" name="mat-2" min="0" step="0.01" inputmode="decimal" value="3.40" autocomplete="off"></div>
+                  <div class="field"><label for="pack-2">Packaging <span class="unit">/ unit</span></label><input type="number" id="pack-2" name="pack-2" min="0" step="0.01" inputmode="decimal" value="0.72" autocomplete="off"></div>
+                  <div class="field"><label for="labor-2">Labor <span class="unit">/ unit</span></label><input type="number" id="labor-2" name="labor-2" min="0" step="0.01" inputmode="decimal" value="0.95" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                  <div class="field"><label for="loss-2">Loss / spoilage rate <span class="unit">%</span></label><input type="number" id="loss-2" name="loss-2" min="0" max="100" step="0.5" inputmode="decimal" value="3" autocomplete="off"></div>
+                  <div class="field hint-field"><span class="field-hint">Order extra on purpose: 100 guests usually means 102–105 finished favors.</span></div>
+                </div>
+              </div>
+
+              <!-- Tier 4 -->
+              <div class="tier-panel" data-panel="3" id="tier-panel-3" role="tabpanel" aria-labelledby="tier-tab-3" hidden>
+                <p class="panel-note">Tier 4 · one client order of <strong>250+ units</strong> — wholesale-style pricing, thin margins hide here.</p>
+                <div class="field-row">
+                  <div class="field"><label for="q-3">Units in this order</label><input type="number" id="q-3" name="q-3" min="1" step="1" inputmode="numeric" value="250" autocomplete="off"></div>
+                  <div class="field"><label for="price-3">List price per unit <span class="unit">USD</span></label><input type="number" id="price-3" name="price-3" min="0" step="0.01" inputmode="decimal" value="10.00" autocomplete="off"></div>
+                </div>
+                <div class="field-row three">
+                  <div class="field"><label for="mat-3">Material cost <span class="unit">/ unit</span></label><input type="number" id="mat-3" name="mat-3" min="0" step="0.01" inputmode="decimal" value="2.95" autocomplete="off"></div>
+                  <div class="field"><label for="pack-3">Packaging <span class="unit">/ unit</span></label><input type="number" id="pack-3" name="pack-3" min="0" step="0.01" inputmode="decimal" value="0.65" autocomplete="off"></div>
+                  <div class="field"><label for="labor-3">Labor <span class="unit">/ unit</span></label><input type="number" id="labor-3" name="labor-3" min="0" step="0.01" inputmode="decimal" value="0.85" autocomplete="off"></div>
+                </div>
+                <div class="field-row">
+                  <div class="field"><label for="loss-3">Loss / spoilage rate <span class="unit">%</span></label><input type="number" id="loss-3" name="loss-3" min="0" max="100" step="0.5" inputmode="decimal" value="3" autocomplete="off"></div>
+                  <div class="field hint-field"><span class="field-hint">Large orders still break. Keep at least 2% for packaging damage and re-makes.</span></div>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="calc-submit">Calculate this tier</button>
+                <button type="button" class="btn btn-ghost" id="reset-btn">Reset</button>
+                <button type="button" class="btn btn-mini" id="copy-link">Copy share link</button>
+              </div>
+              <p class="form-footnote">Your numbers stay in this browser (localStorage) — nothing is uploaded.</p>
+            </form>
+          </div>
+
+          <div class="result-stack">
+            <div class="card result-card" id="result-card" aria-live="polite">
+              <div class="signal-top">
+                <div class="signal-lamp" id="signal-lamp" data-status="caution" aria-hidden="true">
+                  <span class="lamp lamp-loss"></span><span class="lamp lamp-caution"></span><span class="lamp lamp-healthy"></span>
+                </div>
+                <div class="signal-id">
+                  <span class="signal-kicker">Profit signal</span>
+                  <strong class="signal-label" id="signal-label">CAUTION</strong>
+                </div>
+              </div>
+              <h3 class="signal-title" id="signal-title">—</h3>
+              <p class="signal-text" id="signal-text">—</p>
+
+              <div class="profit-hero">
+                <strong class="profit-main" id="profit-main">$0.00</strong>
+                <span class="profit-cap">profit per unit</span>
+                <span class="profit-sub" id="profit-sub">—</span>
+              </div>
+
+              <ul class="breakdown" aria-label="Per-unit breakdown">
+                <li><span>List price per unit</span><b id="bd-price">$0.00</b></li>
+                <li><span id="bd-fee-label">Etsy fees per unit</span><b id="bd-fees">$0.00</b><small id="bd-fees-detail"></small></li>
+                <li><span>Materials</span><b id="bd-mat">$0.00</b><small id="bd-mat-detail"></small></li>
+                <li><span>Packaging</span><b id="bd-pack">$0.00</b></li>
+                <li><span>Labor</span><b id="bd-labor">$0.00</b></li>
+                <li id="bd-tax-row" hidden><span>Sales tax remitted</span><b id="bd-tax">$0.00</b><small id="bd-tax-detail"></small></li>
+                <li class="total"><span>Profit per unit</span><b id="bd-profit">$0.00</b></li>
+              </ul>
+
+              <div class="metrics">
+                <div class="metric"><span>Breakeven price</span><b id="m-breakeven">$0.00</b></div>
+                <div class="metric"><span>Price at target margin</span><b id="m-target">$0.00</b></div>
+                <div class="metric"><span>Profit per order</span><b id="m-order-profit">$0.00</b></div>
+                <div class="metric"><span>Order value</span><b id="m-order-rev">$0.00</b></div>
+                <div class="metric"><span>Fees per order</span><b id="m-order-fees">$0.00</b></div>
+                <div class="metric"><span>Cost per order</span><b id="m-order-cost">$0.00</b></div>
+              </div>
+
+              <p class="result-note" id="result-note">—</p>
+              <div class="result-actions">
+                <button type="button" class="btn btn-soft" id="copy-result">Copy result</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================== Comparison table ============================== -->
+        <div class="card table-card">
+          <div class="table-head">
+            <h3>All four tiers side by side</h3>
+            <p>Same channel, sales tax and target margin — edited per tier for units, cost and list price</p>
+          </div>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Tier</th>
+                  <th scope="col" class="num">Units</th>
+                  <th scope="col" class="num">List price<br><small>per unit</small></th>
+                  <th scope="col" class="num">Cost per unit<br><small>incl. loss</small></th>
+                  <th scope="col" class="num">Fees<br><small>per unit</small></th>
+                  <th scope="col" class="num">Profit<br><small>per unit</small></th>
+                  <th scope="col" class="num">Margin</th>
+                  <th scope="col" class="num">Order profit</th>
+                  <th scope="col">Signal</th>
+                </tr>
+              </thead>
+              <tbody id="compare-body"></tbody>
+            </table>
+          </div>
+          <p class="table-foot">Fees per order: Etsy = 6.5% transaction + $0.20 listing + 3% + $0.25 payment processing (9.5% + $0.45); Stripe = 2.9% + $0.30. The fixed part is divided by the units in the order. Cost per unit = (material + packaging + labor) × (1 + loss rate). Target margin applies to net revenue after any sales tax carved out of a tax-inclusive price.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FEE REFERENCE ============================== -->
+    <section id="reference" class="reference-section" aria-labelledby="reference-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The fee sheet</p>
+          <h2 id="reference-title">What Etsy and Stripe take from a favor order (2026 US rates)</h2>
+        </div>
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="ref-table">
+              <thead>
+                <tr>
+                  <th scope="col">Fee line</th>
+                  <th scope="col">Etsy</th>
+                  <th scope="col">Stripe</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Percentage fee</th><td>6.5% transaction fee on the item price</td><td>2.9% per successful card charge</td></tr>
+                <tr><th scope="row">Payment processing</th><td>3% + $0.25 per order (US)</td><td>Included in 2.9% + $0.30</td></tr>
+                <tr><th scope="row">Listing fee</th><td>$0.20 per listing, renewed when it sells</td><td>—</td></tr>
+                <tr><th scope="row">Fixed fee per order</th><td>$0.20 + $0.25 = $0.45</td><td>$0.30</td></tr>
+                <tr><th scope="row">All-in on the item subtotal</th><td>9.5% + $0.45 per order</td><td>2.9% + $0.30 per order</td></tr>
+                <tr><th scope="row">Not modelled here</th><td>Offsite Ads (15% / 12%), Etsy Ads, shipping labels, currency conversion</td><td>Invoicing add-ons, disputes ($15), international cards (+1.5%), instant payouts</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-foot">Checked December 23, 2026 against Etsy's Fees &amp; Payments policy and Stripe's US pricing page. Standard US pricing in USD; tax on fees is not included. Rates can change — confirm in your seller dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GUIDE ============================== -->
+    <section id="guide" class="guide-section" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">The fine print, explained</p>
+          <h2 id="guide-title">How to read a favor tier like a maker who stays in business</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="editorial-card card">
+            <span class="editorial-no">01</span>
+            <h3>Tier by units, not by guesswork</h3>
+            <p>A 25-unit order and a 250-unit order are different products. Bulk supplies cut material cost per unit, and your labor per unit usually drops too — but the list price has to drop with them or the client walks. Put your real numbers in each of the four tiers: the comparison table is where the tier that actually pays your rent becomes obvious.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">02</span>
+            <h3>The fixed fee is a tier tax</h3>
+            <p>Etsy charges $0.20 for the listing renewal plus $0.25 per order in payment processing; Stripe charges $0.30. On a 25-unit order that $0.45 is $0.018 per unit — tiny. But the percentage is the bigger bite on Etsy: 9.5% of the subtotal versus 2.9% on Stripe. On the same $10.50 favor, Etsy costs $1.02 per unit while Stripe costs about $0.32. Price the marketplace fee into the listing, not out of your margin.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">03</span>
+            <h3>Loss rate keeps you honest</h3>
+            <p>Favors break, labels peel and you always make a few extra jars to cover the guest who drops theirs. A 3% loss rate multiplies material, packaging and labor by 1.03. Small hand-poured batches often need 5–8%; a bulk printed favor may need 2%. If you leave loss at zero, every tier looks healthier than your bank account will feel.</p>
+          </article>
+          <article class="editorial-card card">
+            <span class="editorial-no">04</span>
+            <h3>Sales tax is pass-through money</h3>
+            <p>Sales tax is not your revenue. On Etsy, the marketplace collects and remits marketplace facilitator tax on orders in states with such laws. On your own Stripe checkout you may need to register and collect where you have nexus. The calculator lets you set the rate and decide whether it is added on top of your list price (the buyer pays it) or already inside the price you charge (you carve it out and remit it).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Questions, answered</p>
+          <h2 id="faq-title">FavorTier FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How do I price event favors for weddings and parties?</summary>
+            <p>Start with the real cost of one unit — materials, packaging and your labor — then add a loss allowance for breakage and overproduction. Add the selling fees (Etsy takes 6.5% + $0.20 + 3% + $0.25 per order; Stripe takes 2.9% + $0.30) and divide the fixed part by the number of units in the order. Price above your breakeven and check that the margin clears the target you set — the calculator shows LOSS, CAUTION or HEALTHY for each tier.</p>
+          </details>
+          <details>
+            <summary>How much does Etsy take from an event favor order?</summary>
+            <p>Etsy charges a 6.5% transaction fee on the item price, a $0.20 listing fee that renews when the listing sells, and payment processing of 3% + $0.25 per order in the US. Together that is 9.5% of the item subtotal plus $0.45 per order. On a $10.50 favor in a 25-unit order, the fees come to about $1.02 per unit ($25.39 for the order). Offsite Ads, Etsy Ads and shipping labels are not included.</p>
+          </details>
+          <details>
+            <summary>What do Stripe fees look like on the same order?</summary>
+            <p>Stripe's standard US rate is 2.9% + $0.30 per successful card charge. On the same $262.50 order that is $7.61 + $0.30 = $7.91, or about $0.32 per unit — much less than Etsy's marketplace fee, because you are paying for your own website, invoicing and traffic. The calculator switches the whole worksheet between Etsy and Stripe.</p>
+          </details>
+          <details>
+            <summary>What is a healthy profit margin for event favors?</summary>
+            <p>Most small-batch favor makers aim for 30–40% profit margin after materials, labor and selling fees, and the default target here is 30%. Below 20% there is little room to absorb a failed batch, a rush order or a discount request. Enter your own target margin and the calculator flags every tier that falls short as CAUTION and every tier that loses money as LOSS.</p>
+          </details>
+          <details>
+            <summary>Why include a loss or spoilage rate?</summary>
+            <p>Favors break, labels peel and you always make a few extra jars or boxes to cover defects. A 3% loss rate means every finished unit costs (material + packaging + labor) x 1.03. Set the rate per tier: small hand-poured batches usually waste more than bulk orders.</p>
+          </details>
+          <details>
+            <summary>How is the breakeven price calculated?</summary>
+            <p>Breakeven is the list price at which profit per unit is exactly zero. With sales tax added on top: breakeven = (cost per unit + fixed fee per unit) / (1 - percentage fee rate). For Etsy that is (cost + $0.45 / units) / 0.905; for Stripe it is (cost + $0.30 / units) / 0.971. If the list price is tax-inclusive, the formula divides by (1 / (1 + tax rate) - percentage fee rate) instead.</p>
+          </details>
+          <details>
+            <summary>Should I add sales tax on Etsy or on my own Stripe checkout?</summary>
+            <p>It depends on how you sell. Etsy is a marketplace facilitator and collects and remits sales tax on marketplace orders in states with such laws, so it is not your revenue. On your own Stripe checkout you may need to register and collect where you have nexus. This tool lets you edit the sales tax rate and choose whether it is added on top of the listed price (buyer pays) or already included in it (you remit it from the price). Ask a tax professional about your state.</p>
+          </details>
+          <details>
+            <summary>How does tiered pricing change profit?</summary>
+            <p>Two effects add up: bulk materials, packaging and labor lower the cost per unit at larger tiers, and each order spreads the fixed fee ($0.45 on Etsy, $0.30 on Stripe) over more units. Drop your per-unit price as the tier grows, but keep checking that the margin at 250+ units still clears your target — the comparison table shows all four tiers side by side.</p>
+          </details>
+          <details>
+            <summary>What is not included in the estimate?</summary>
+            <p>Offsite Ads (15% on Etsy under $10,000 a year, 12% above), Etsy Ads, shipping and labels, payment disputes, subscription tools, income tax and tax on fees. Numbers are rounded to cents and use the rates checked on December 23, 2026. Add an extra cushion if you advertise.</p>
+          </details>
+          <details>
+            <summary>Is FavorTier a tax or financial advisor?</summary>
+            <p>No. FavorTier is a free planning calculator by KJI Studio and is not affiliated with Etsy or Stripe. Results are estimates for pricing decisions only, not tax, legal or accounting advice. Etsy and Stripe rates and sales tax rules can change — verify them in your seller dashboard and with a qualified professional before you set final client prices.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SOURCES ============================== -->
+    <section id="sources" class="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Sources</p>
+          <h2 id="sources-title">Official pages we checked</h2>
+        </div>
+        <div class="source-grid">
+          <a class="source-link card" href="https://www.etsy.com/legal/fees/" target="_blank" rel="noopener">
+            <span class="source-kicker">Etsy</span>
+            <strong>Fees &amp; Payments policy</strong>
+            <span>6.5% transaction fee · $0.20 listing · 3% + $0.25 processing (US)</span>
+          </a>
+          <a class="source-link card" href="https://help.etsy.com/hc/en-us/articles/115013328108" target="_blank" rel="noopener">
+            <span class="source-kicker">Etsy Help</span>
+            <strong>How Etsy fees work</strong>
+            <span>Listing, transaction and payment processing fees explained</span>
+          </a>
+          <a class="source-link card" href="https://help.etsy.com/hc/en-us/articles/360000350528" target="_blank" rel="noopener">
+            <span class="source-kicker">Etsy Help</span>
+            <strong>Marketplace facilitator sales tax</strong>
+            <span>How Etsy collects and remits sales tax on marketplace orders</span>
+          </a>
+          <a class="source-link card" href="https://stripe.com/pricing" target="_blank" rel="noopener">
+            <span class="source-kicker">Stripe</span>
+            <strong>Pricing — United States</strong>
+            <span>2.9% + $0.30 per successful card charge</span>
+          </a>
+          <a class="source-link card" href="https://docs.stripe.com/payments/pricing" target="_blank" rel="noopener">
+            <span class="source-kicker">Stripe Docs</span>
+            <strong>Pricing and fees</strong>
+            <span>Domestic, international cards, currency conversion and disputes</span>
+          </a>
+          <a class="source-link card" href="https://www.streamlinedsalestax.org/" target="_blank" rel="noopener">
+            <span class="source-kicker">SSTGB</span>
+            <strong>Streamlined Sales Tax Governing Board</strong>
+            <span>State sales tax rates and registration resources</span>
+          </a>
+        </div>
+
+        <div class="disclaimer card" id="disclaimer">
+          <h3>Estimate, not advice</h3>
+          <p>FavorTier is a free planning calculator by <strong>KJI Studio</strong> and is <strong>not affiliated with, endorsed by or sponsored by Etsy or Stripe</strong>. Fee rates reflect US standard pricing in USD checked on <strong>December 23, 2026</strong> (Etsy 6.5% transaction + $0.20 listing + 3% + $0.25 payment processing; Stripe 2.9% + $0.30) and exclude Offsite Ads, Etsy Ads, shipping, disputes, income tax and tax on fees. Sales tax rules vary by state. Results are working estimates for pricing decisions, <strong>not tax, legal or accounting advice</strong> — confirm current rates and your tax obligations with the official platforms and a qualified professional.</p>
+          <p class="disclaimer-meta">Checked 2026-12-23 · Etsy Fees &amp; Payments policy · Stripe US pricing · Marketplace facilitator tax guidance</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product / affiliate cards (rendered from config.js) -->
+  <div class="slot-stack">
+    <div id="promo-slot" class="container slot" hidden></div>
+    <div id="affiliate-slot" class="container slot" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">FavorTier</p>
+        <p class="footer-desc">Event Favor Tiered Pricing Calculator · US fees 2026 · by KJI Studio · free web tool</p>
+        <p class="footer-link" id="listing-link" hidden></p>
+      </div>
+      <div class="footer-meta">
+        <a href="#calc">Calculator</a>
+        <a href="#reference">Fee table</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

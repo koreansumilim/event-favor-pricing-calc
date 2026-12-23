@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://koreansumilim.github.io/event-favor-pricing-calc/sitemap.xml
