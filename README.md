@@ -26,7 +26,7 @@
 
 1. 메인 CTA: **Wedding & Event Favor Business Kit** ($24.00) — https://standby76.gumroad.com/l/us-event-favor-business-kit (`rel="noopener sponsored"`)
 2. 그 아래 **EverBee Editor's tip 카드** — https://www.everbee.io/?via=sumi (`rel="sponsored noopener"`), 11px 회색 제휴 고지
-3. 푸터 작은 텍스트 링크: ListingPull Pro ($9.99) — https://standby76.gumroad.com/l/listingpull-pro
+3. 푸터 작은 텍스트 링크: ListingPull Pro ($9.99) — https://standby76.gumroad.com/l/listingpull-pro + `Install free on Chrome Web Store →` 보조 링크(`#listing-cws-link`)
 
 ## 기준
 

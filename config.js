@@ -49,6 +49,8 @@ window.FAVORTIER_CONFIG = {
     enabled: true,
     label: 'Also by KJI Studio: ListingPull Pro — export Etsy listings, hidden tags & reviews ($9.99) →',
     url: 'https://standby76.gumroad.com/l/listingpull-pro',
-    rel: 'noopener sponsored'
+    rel: 'noopener sponsored',
+    cwsLabel: 'Install free on Chrome Web Store →',
+    cwsUrl: 'https://chromewebstore.google.com/detail/jgbldlbfefhgninaphkdkghalpfinbem'
   }
 };

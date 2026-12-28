@@ -527,7 +527,8 @@
     if (llSlot) {
       if (ll.enabled && ll.url) {
         llSlot.hidden = false;
-        llSlot.innerHTML = '<a href="' + esc(ll.url) + '" target="_blank" rel="' + esc(ll.rel || 'noopener sponsored') + '">' + esc(ll.label || '') + '</a>';
+        llSlot.innerHTML = '<a href="' + esc(ll.url) + '" target="_blank" rel="' + esc(ll.rel || 'noopener sponsored') + '">' + esc(ll.label || '') + '</a>' +
+          (ll.cwsUrl ? ' · <a id="listing-cws-link" href="' + esc(ll.cwsUrl) + '" target="_blank" rel="noopener">' + esc(ll.cwsLabel || 'Install free on Chrome Web Store →') + '</a>' : '');
       } else { llSlot.hidden = true; llSlot.innerHTML = ''; }
     }
   }
