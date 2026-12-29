@@ -24,8 +24,8 @@ DEPLOY_URL = "https://koreansumilim.github.io/event-favor-pricing-calc/"
 PROMO_URL = "https://standby76.gumroad.com/l/us-event-favor-business-kit"
 AFF_URL = "https://www.everbee.io/?via=sumi"
 AFF_NOTE = "Affiliate link — we may earn a commission at no extra cost to you."
-LISTING_URL = "https://standby76.gumroad.com/l/listingpull-pro"
-LISTING_CWS_URL = "https://chromewebstore.google.com/detail/jgbldlbfefhgninaphkdkghalpfinbem"
+LISTING_URL = "https://standby76.gumroad.com/l/listingpull-pro?utm_source=event-favor-pricing-calc"
+LISTING_CWS_URL = "https://chromewebstore.google.com/detail/jgbldlbfefhgninaphkdkghalpfinbem?utm_source=event-favor-pricing-calc"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
@@ -432,10 +432,12 @@ def main():
             check("slot.affiliate_note_style", "제휴 고지 11px 회색", aff_style["size"] == "11px" and aff_style["color"] in ("rgb(154, 148, 168)",), aff_style)
             ll = page.get_attribute("#listing-link a", "href")
             cws_href = page.get_attribute("#listing-cws-link", "href")
-            check("slot.listing_link", "푸터 ListingPull Pro 작은 텍스트 링크", ll == LISTING_URL, ll)
+            check("slot.listing_link", "푸터 ListingPull Pro 작은 텍스트 링크(utm_source=event-favor-pricing-calc · click ID)",
+                  ll == LISTING_URL and page.get_attribute("#listing-gumroad-link", "data-goatcounter-click") == "cta:event-favor-pricing-calc:gumroad", ll)
             check("slot.listing_cws_link", "푸터 'Install free on Chrome Web Store →' 보조 링크 (target _blank · rel noopener)",
                   cws_href == LISTING_CWS_URL and page.get_attribute("#listing-cws-link", "target") == "_blank"
                   and page.get_attribute("#listing-cws-link", "rel") == "noopener"
+                  and page.get_attribute("#listing-cws-link", "data-goatcounter-click") == "cta:event-favor-pricing-calc:cws"
                   and "Install free on Chrome Web Store" in page.inner_text("#listing-cws-link"), cws_href)
 
             # ---- FAQ interactions ----

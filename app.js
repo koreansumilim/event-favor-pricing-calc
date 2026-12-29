@@ -527,8 +527,8 @@
     if (llSlot) {
       if (ll.enabled && ll.url) {
         llSlot.hidden = false;
-        llSlot.innerHTML = '<a href="' + esc(ll.url) + '" target="_blank" rel="' + esc(ll.rel || 'noopener sponsored') + '">' + esc(ll.label || '') + '</a>' +
-          (ll.cwsUrl ? ' · <a id="listing-cws-link" href="' + esc(ll.cwsUrl) + '" target="_blank" rel="noopener">' + esc(ll.cwsLabel || 'Install free on Chrome Web Store →') + '</a>' : '');
+        llSlot.innerHTML = '<a id="listing-gumroad-link" href="' + esc(ll.url) + '" target="_blank" rel="' + esc(ll.rel || 'noopener sponsored') + '" data-goatcounter-click="cta:event-favor-pricing-calc:gumroad">' + esc(ll.label || '') + '</a>' +
+          (ll.cwsUrl ? ' · <a id="listing-cws-link" href="' + esc(ll.cwsUrl) + '" target="_blank" rel="noopener" data-goatcounter-click="cta:event-favor-pricing-calc:cws">' + esc(ll.cwsLabel || 'Install free on Chrome Web Store →') + '</a>' : '');
       } else { llSlot.hidden = true; llSlot.innerHTML = ''; }
     }
   }
